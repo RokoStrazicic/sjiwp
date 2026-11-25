@@ -17,8 +17,13 @@ h2{
    color: #ffffff;
 
 }
-a {
+.html {
     color: cyan;;
+    text-decoration: none;
+    font-size: 36px;
+}
+.css{
+    color: tomato; 
     text-decoration: none;
     font-size: 36px;
 }
