@@ -26,3 +26,6 @@ p{
     font-style:italic;
     line-height: 1.6;
 }
+h4 {
+    text-align: bottom;
+}
