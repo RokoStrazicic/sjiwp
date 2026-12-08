@@ -8,12 +8,13 @@ body {
     background-color: #264653;
     color: white;
     text-align: center;
+    padding: 20px;
   }
   nav{
     background-color: #2a9d8f;
     color: white;
     text-align: center;
-    padding: 10px
+    padding: 10px;
   }
   footer{
     text-align: center;
@@ -27,11 +28,11 @@ body {
 }
 main h2{
     color: #264653;
-    border: 2px solid #2a9d8f;
+    border-bottom: 2px solid #2a9d8f;
 
 }
 header p{
-   /*fale kose crte*/
+   font-style: italic;
 }
 article h3{
     color: #e76f51;
@@ -44,7 +45,7 @@ section > p
 
 #smjerovi article{
     border-left: 4px solid #e76f51;
-    padding-left: 12px
+    padding-left: 12px;
 
 }
 a[target="_blank"] {        
